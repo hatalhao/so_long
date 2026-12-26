@@ -50,3 +50,10 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# macOS and local editor files
+.DS_Store
+.vscode/
+
+# Project build output
+/so_long
